@@ -1,0 +1,371 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VYBE — Discover events, plan celebrations and create unforgettable memories.">
+  <title>VYBE | Discover. Plan. Experience.</title>
+
+  <link rel="stylesheet" href="./style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <a href="#home" class="logo">VYBE<span>.</span></a>
+
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#occasions">Occasions</a>
+      <a href="#explore">Explore</a>
+      <a href="#calendar">Calendar</a>
+      <a href="#bookings">My Bookings</a>
+      <a href="#studio">Plan an Event</a>
+    </nav>
+
+    <a href="#studio" class="nav-cta">Create Event ↗</a>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">YOUR MOMENTS. YOUR MAGIC.</span>
+
+        <h1>
+          Make Every<br>
+          Moment <span>Unforgettable.</span>
+        </h1>
+
+        <p>
+          Discover exciting events, plan beautiful celebrations,
+          bring people together and turn your special moments into
+          unforgettable memories.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#explore" class="btn-primary">Explore Events ↗</a>
+          <a href="#studio" class="btn-secondary">Plan Your Event</a>
+        </div>
+
+        <div class="hero-stats">
+          <div><strong>08+</strong><span>Occasion types</span></div>
+          <div><strong>∞</strong><span>Memories to make</span></div>
+          <div><strong>01</strong><span>Place for everything</span></div>
+        </div>
+      </div>
+
+      <div class="hero-floating-card">
+        <span class="floating-icon">✦</span>
+        <div>
+          <strong>Your next big moment</strong>
+          <p>Starts right here.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker">
+      DISCOVER <span>✦</span> CELEBRATE <span>✦</span>
+      CONNECT <span>✦</span> CREATE MEMORIES <span>✦</span>
+      DISCOVER <span>✦</span> CELEBRATE
+    </div>
+
+    <!-- OCCASIONS -->
+    <section class="occasion-section" id="occasions">
+
+      <div class="section-heading">
+        <span class="eyebrow">FIND YOUR KIND OF MAGIC</span>
+        <h2>Every Occasion.<br><span>One Place.</span></h2>
+        <p>
+          From intimate celebrations to unforgettable experiences,
+          find the perfect event for every moment.
+        </p>
+      </div>
+
+      <div class="occasion-grid">
+
+        <button class="occasion-card" onclick="filterEvents('Birthday')">
+          <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=800" alt="Birthday party">
+          <div class="occasion-overlay">
+            <span>01 / CELEBRATE</span>
+            <h3>Birthday Parties</h3>
+            <p>Make another year unforgettable ↗</p>
+          </div>
+        </button>
+
+        <button class="occasion-card" onclick="filterEvents('Wedding')">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800" alt="Wedding celebration">
+          <div class="occasion-overlay">
+            <span>02 / FOREVER</span>
+            <h3>Weddings</h3>
+            <p>Your beautiful beginning ↗</p>
+          </div>
+        </button>
+
+        <button class="occasion-card" onclick="filterEvents('Baby Shower')">
+          <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?w=800" alt="Baby shower">
+          <div class="occasion-overlay">
+            <span>03 / NEW BEGINNINGS</span>
+            <h3>Baby Showers</h3>
+            <p>A little joy, a lot of love ↗</p>
+          </div>
+        </button>
+
+        <button class="occasion-card" onclick="filterEvents('College')">
+          <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=800" alt="College celebration">
+          <div class="occasion-overlay">
+            <span>04 / CAMPUS LIFE</span>
+            <h3>College Events</h3>
+            <p>Make memories together ↗</p>
+          </div>
+        </button>
+
+        <button class="occasion-card" onclick="filterEvents('Corporate')">
+          <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=800" alt="Corporate event">
+          <div class="occasion-overlay">
+            <span>05 / CONNECT</span>
+            <h3>Corporate Events</h3>
+            <p>Bring great minds together ↗</p>
+          </div>
+        </button>
+
+        <button class="occasion-card" onclick="filterEvents('Concert')">
+          <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=800" alt="Concert">
+          <div class="occasion-overlay">
+            <span>06 / FEEL THE MUSIC</span>
+            <h3>Concerts & DJ Nights</h3>
+            <p>Turn up the unforgettable ↗</p>
+          </div>
+        </button>
+
+        <button class="occasion-card" onclick="filterEvents('Engagement')">
+          <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800" alt="Engagement">
+          <div class="occasion-overlay">
+            <span>07 / THE YES MOMENT</span>
+            <h3>Engagements</h3>
+            <p>Celebrate your next chapter ↗</p>
+          </div>
+        </button>
+
+        <button class="occasion-card" onclick="filterEvents('Anniversary')">
+          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800" alt="Anniversary">
+          <div class="occasion-overlay">
+            <span>08 / STILL IN LOVE</span>
+            <h3>Anniversaries</h3>
+            <p>Celebrate every year of love ↗</p>
+          </div>
+        </button>
+
+      </div>
+    </section>
+
+    <!-- EXPLORE EVENTS -->
+    <section class="events-section" id="explore">
+      <div class="section-heading section-heading-row">
+        <div>
+          <span class="eyebrow">WHAT'S HAPPENING</span>
+          <h2>Discover Events<span>.</span></h2>
+          <p>Find your next unforgettable experience.</p>
+        </div>
+        <span class="section-note">FIND YOUR NEXT VYBE ↗</span>
+      </div>
+
+      <div class="filter-buttons">
+        <button class="filter-btn active" onclick="filterEvents('All')">All Events</button>
+        <button class="filter-btn" onclick="filterEvents('Birthday')">Birthdays</button>
+        <button class="filter-btn" onclick="filterEvents('Wedding')">Weddings</button>
+        <button class="filter-btn" onclick="filterEvents('Baby Shower')">Baby Showers</button>
+        <button class="filter-btn" onclick="filterEvents('College')">College</button>
+        <button class="filter-btn" onclick="filterEvents('Corporate')">Corporate</button>
+        <button class="filter-btn" onclick="filterEvents('Concert')">Concerts</button>
+        <button class="filter-btn" onclick="filterEvents('Engagement')">Engagements</button>
+        <button class="filter-btn" onclick="filterEvents('Anniversary')">Anniversaries</button>
+      </div>
+
+      <div class="events-grid" id="eventsGrid"></div>
+    </section>
+
+    <!-- FEATURE BANNER -->
+    <section class="feature-banner">
+      <div>
+        <span class="eyebrow">MORE THAN JUST AN EVENT</span>
+        <h2>Big ideas deserve<br><span>beautiful experiences.</span></h2>
+        <p>Plan the details. Bring your people together. Enjoy the moment.</p>
+        <a href="#studio" class="btn-primary">Start Planning ↗</a>
+      </div>
+      <div class="feature-decoration">V.</div>
+    </section>
+
+    <!-- CALENDAR -->
+    <section class="calendar-section" id="calendar">
+      <div class="section-heading">
+        <span class="eyebrow">NEVER MISS A MOMENT</span>
+        <h2>Your Event Calendar<span>.</span></h2>
+        <p>Keep track of your upcoming event dates.</p>
+      </div>
+
+      <div class="calendar-panel">
+        <div class="calendar-top">
+          <div>
+            <h3>Your Calendar</h3>
+            <p>Events happening this month</p>
+          </div>
+          <span class="calendar-label">MY SCHEDULE</span>
+        </div>
+        <div class="calendar-grid" id="calendarGrid"></div>
+      </div>
+    </section>
+
+    <!-- BOOKINGS -->
+    <section class="bookings-section" id="bookings">
+      <div class="section-heading">
+        <span class="eyebrow">YOUR EXPERIENCES</span>
+        <h2>My Bookings<span>.</span></h2>
+        <p>All your reserved events in one place.</p>
+      </div>
+
+      <div id="bookingsList" class="bookings-list">
+        <p class="empty-message">Your reservations will appear here.</p>
+      </div>
+    </section>
+
+    <!-- EVENT PLANNER -->
+    <section class="studio-section" id="studio">
+
+      <div class="section-heading">
+        <span class="eyebrow">YOUR DREAM. YOUR STUDIO.</span>
+        <h2>Let's Make It <span>Happen.</span></h2>
+        <p>
+          Plan your special occasion your way. From the guest list
+          to the smallest detail, start creating your perfect event.
+        </p>
+      </div>
+
+      <div class="planner-intro">
+        <div class="planner-intro-icon">✦</div>
+        <div>
+          <h3>Your celebration starts here</h3>
+          <p>Tell us what you're imagining. We'll help you organise it.</p>
+        </div>
+      </div>
+
+      <div class="studio-panel">
+        <form class="studio-form" id="eventForm">
+
+          <div class="form-field full">
+            <label for="eventCategory">01 — What are you planning?</label>
+            <select name="category" id="eventCategory" required>
+              <option value="">Choose your occasion</option>
+              <option value="Birthday">🎂 Birthday Party</option>
+              <option value="Wedding">💍 Wedding</option>
+              <option value="Engagement">💜 Engagement</option>
+              <option value="Baby Shower">🍼 Baby Shower</option>
+              <option value="Anniversary">❤️ Anniversary</option>
+              <option value="College">🎓 College Event</option>
+              <option value="Corporate">🏢 Corporate Event</option>
+              <option value="Concert">🎵 Concert / DJ Night</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="eventName">02 — Event Name</label>
+            <input type="text" name="name" id="eventName" placeholder="e.g. My Dream Birthday" required>
+          </div>
+
+          <div class="form-field">
+            <label for="eventDate">03 — Event Date</label>
+            <input type="date" name="date" id="eventDate" required>
+          </div>
+
+          <div class="form-field">
+            <label for="eventLocation">04 — Venue / Location</label>
+            <input type="text" name="location" id="eventLocation" placeholder="City or venue name" required>
+          </div>
+
+          <div class="form-field">
+            <label for="eventGuests">05 — Number of Guests</label>
+            <input type="number" name="guests" id="eventGuests" min="1" placeholder="e.g. 50">
+          </div>
+
+          <div class="form-field">
+            <label for="eventBudget">06 — Estimated Budget (₹)</label>
+            <input type="number" name="budget" id="eventBudget" min="0" placeholder="e.g. 25000">
+          </div>
+
+          <div class="form-field">
+            <label for="eventTheme">07 — Preferred Theme</label>
+            <select name="theme" id="eventTheme">
+              <option value="">Choose a theme</option>
+              <option>Royal & Elegant</option>
+              <option>Pastel Dreams</option>
+              <option>Black & Gold</option>
+              <option>Floral Garden</option>
+              <option>Neon Party</option>
+              <option>Minimal & Modern</option>
+              <option>Custom Theme</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="eventPrice">08 — Ticket Price (public events)</label>
+            <input type="text" name="price" id="eventPrice" placeholder="e.g. ₹299 or Free">
+          </div>
+
+          <div class="form-field full">
+            <label for="eventDescription">09 — Describe Your Dream Event</label>
+            <textarea name="description" id="eventDescription" rows="5" placeholder="Tell us about your ideas, decorations, special arrangements and everything you have imagined..."></textarea>
+          </div>
+
+          <div class="form-field full">
+            <button class="btn-primary submit-event" type="submit">
+              Create My Event ✨
+            </button>
+          </div>
+
+        </form>
+      </div>
+
+      <div class="created-events" id="myCreatedEvents">
+        <div class="created-events-heading">
+          <div>
+            <span class="eyebrow">YOUR CREATIONS</span>
+            <h3>My Planned Events</h3>
+          </div>
+          <span class="created-count">YOUR EVENT SPACE</span>
+        </div>
+        <div id="createdEventsList">
+          <p class="empty-message">Your celebrations will appear here after you create one.</p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <a href="#home" class="logo">VYBE<span>.</span></a>
+      <p>Discover. Plan. Experience.</p>
+      <p>Making every moment unforgettable.</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#occasions">Occasions</a>
+        <a href="#explore">Explore</a>
+        <a href="#studio">Plan an Event</a>
+      </div>
+      <p class="copyright">© 2026 VYBE. All rights reserved.</p>
+    </footer>
+
+  </main>
+
+  <div class="vybe-toast" id="vybeToast"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
