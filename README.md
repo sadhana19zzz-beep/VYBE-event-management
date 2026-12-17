@@ -27,11 +27,16 @@ https://sadhana19zzz-beep.github.io/VYBE-event-management/
 3. Open `index.html` in your browser.
 ## 📸 Website Preview
 
+## 📸 Website Preview
+
 ### 🏠 Homepage
-![VYBE Homepage](screenshots/home%20page.png.png)
+![VYBE Homepage](Screenshot%202026-12-17%20193055.png)
 
 ### 🎉 Explore Events
-![Explore Events](screenshots/explore%20events.png.png)
+![Explore Events](Screenshot%202026-12-17%20193112.png)
 
 ### 📅 Event Studio
-![Event Studio](screenshots/event%20studio.png.png)
+![Event Studio](Screenshot%202026-12-17%20193136.png)
+
+### ✨ Additional Preview
+![VYBE Website Preview](Screenshot%202026-12-17%20193225.png)
